@@ -1,12 +1,12 @@
 {
-    "version": "2.20.1",
+    "version": "2.21.0",
     "description": "Real-time audio effect processor for enhancing music listening",
     "homepage": "https://github.com/Frieve-A/effetune",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Frieve-A/effetune/releases/download/v2.20.1/EffeTune-2.20.1-Windows-Portable.zip",
-            "hash": "842bbe6c8e3bd5ff93646df6067bbc736c5afaee1428c5d75fc6776d0c91474d"
+            "url": "https://github.com/Frieve-A/effetune/releases/download/v2.21.0/EffeTune-2.21.0-Windows-Portable.zip",
+            "hash": "07558054b7ce91fbc1c0185dc82849ab2bafda9bb479600e4dc799d59877a525"
         }
     },
     "shortcuts": [
