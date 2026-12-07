@@ -1,12 +1,12 @@
 {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "description": "Desktop GUI for converting, compressing, verifying, encrypting, and decrypting ROMs and disc images",
     "homepage": "https://github.com/DevYukine/rom-converto",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.26.0/rom-converto-gui-windows-x64-setup.exe#/dl.7z",
-            "hash": "d9b9ae08c0e69105425e7ee7ae46c3cf1c6cee19d33966c38e7a053b6b36a597"
+            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.27.0/rom-converto-gui-windows-x64-setup.exe#/dl.7z",
+            "hash": "6387176410a3f22bc7ec1b733396ba90f71d794ecb9d13f3c8e8f49e33ba0b58"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force",
