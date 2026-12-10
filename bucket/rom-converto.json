@@ -1,12 +1,12 @@
 {
-    "version": "0.27.0",
+    "version": "0.28.0",
     "description": "Convert, compress, verify, encrypt, and decrypt ROMs and disc images",
     "homepage": "https://github.com/DevYukine/rom-converto",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.27.0/rom-converto-cli-windows-x64.exe",
-            "hash": "1eeaa65c1ae7a1ee95cdf3e979e89b0f6226994773b56c11d9368bdb12ccb722"
+            "url": "https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-cli-windows-x64.exe",
+            "hash": "50159d7803486c52c2fe9b7719b2cfb8993c9768e7f22c7e50554cbbd41d9544"
         }
     },
     "bin": [
